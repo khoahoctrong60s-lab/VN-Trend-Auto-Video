@@ -21,92 +21,99 @@
     {
       "type": "title",
       "badge": "Góc nhìn VN Trend",
-      "heading": "Sai lầm khi chọn sai phong cách đầu tư",
-      "subheading": "Bí quyết để không lạc lối trên thị trường",
+      "heading": "Sai lầm khi chọn cổ phiếu",
+      "subheading": "Bí mật từ nhà đầu tư lâu năm",
       "highlight": [
-        "sai phong cách đầu tư"
+        "cổ phiếu"
       ],
-      "narration": "Sai lầm khi chọn sai phong cách đầu tư thường khiến nhà đầu tư mới dễ mất phương hướng.",
-      "duration": 5.5
+      "duration": 4.5,
+      "narration": "Sai lầm khi chọn cổ phiếu khiến nhiều nhà đầu tư mới mất tiền oan là gì?"
     },
     {
       "type": "bullets",
-      "heading": "Đặc điểm của nhà đầu tư mới",
-      "items": [
-        "Thích mua theo hội nhóm",
-        "Chờ đợi cổ phiếu hồi phục",
-        "Thiếu chiến lược rõ ràng"
+      "heading": "Bẫy tâm lý phổ biến",
+      "bullets": [
+        "Mua vì nghe lời đồn",
+        "Thấy giảm sâu là bắt đáy",
+        "Không có kế hoạch thoát",
+        "Trung bình giá xuống liên tục"
       ],
-      "narration": "Nhà đầu tư mới thường có thói quen thích mua theo hội nhóm, chờ đợi cổ phiếu hồi phục và thiếu chiến lược rõ ràng.",
-      "duration": 6.5
+      "items": [
+        "Mua vì nghe lời đồn",
+        "Thấy giảm sâu là bắt đáy",
+        "Không có kế hoạch thoát",
+        "Trung bình giá xuống liên tục"
+      ],
+      "duration": 6.5,
+      "narration": "Mua vì nghe lời đồn, thấy giảm sâu là bắt đáy, không có kế hoạch thoát và trung bình giá xuống liên tục."
     },
     {
       "type": "comparison",
-      "heading": "Đầu cơ và Đầu tư",
+      "heading": "F0 vs Nhà đầu tư kinh nghiệm",
       "left": {
-        "title": "Lướt sóng ngắn",
+        "title": "Nhà đầu tư F0",
         "items": [
-          "Theo dõi bảng điện",
-          "Biến động từng phút",
-          "Rủi ro T cộng"
+          "Đuổi theo tin đồn",
+          "Nhìn bảng điện từng phút",
+          "Mua bán theo cảm xúc"
         ]
       },
       "right": {
-        "title": "Theo xu hướng",
+        "title": "F1 kinh nghiệm",
         "items": [
-          "Bám sát dòng tiền",
-          "Nắm bắt con sóng lớn",
-          "Quản trị vốn chặt"
+          "Chờ xu hướng rõ ràng",
+          "Quản trị rủi ro chặt",
+          "Tuân thủ kỷ luật vốn"
         ]
       },
-      "narration": "Lướt sóng ngắn gắn liền với việc theo dõi bảng điện và rủi ro tê cộng, trong khi theo xu hướng giúp bạn bám sát dòng tiền lớn và nắm bắt con sóng lớn.",
-      "duration": 7.5
+      "duration": 7.0,
+      "narration": "Nhà đầu tư F0 thường đuổi theo tin đồn và nhìn bảng điện từng phút, trong khi F1 kinh nghiệm luôn chờ xu hướng rõ ràng và quản trị rủi ro chặt."
     },
     {
       "type": "bar-chart",
-      "heading": "Hiệu suất theo nhịp thị trường",
+      "heading": "Tỷ suất sinh lợi theo phương pháp",
       "unit": "phần trăm",
       "data": [
         {
-          "label": "Nhịp dò đáy",
-          "value": 5
+          "label": "Đu trend ngắn",
+          "value": 15
         },
         {
-          "label": "Nhịp xác nhận",
-          "value": 18
+          "label": "Bắt đáy mò kim",
+          "value": -5
         },
         {
-          "label": "Nhịp bùng nổ",
-          "value": 35
+          "label": "Theo dòng tiền lớn",
+          "value": 25
         }
       ],
-      "narration": "Hiệu suất tăng từ năm phần trăm ở nhịp dò đáy lên mười tám phần trăm khi có xác nhận, và đạt ba mươi lăm phần trăm ở nhịp bùng nổ nhờ đi theo xu hướng.",
-      "duration": 8.0
+      "duration": 6.5,
+      "narration": "Chiến lược theo dòng tiền lớn mang lại tỷ suất sinh lợi hai mươi lăm phần trăm, vượt trội hơn hẳn âm năm phần trăm khi bắt đáy mò kim."
+    },
+    {
+      "type": "number-counter",
+      "heading": "Quy tắc vàng quản trị",
+      "number": 8,
+      "value": 8,
+      "suffix": " phần trăm",
+      "label": "Điểm cắt lỗ tối đa cho mỗi vị thế",
+      "duration": 5.0,
+      "narration": "Hãy ghi nhớ quy tắc vàng là đặt điểm cắt lỗ tối đa tám phần trăm cho mỗi vị thế."
     },
     {
       "type": "quote",
-      "text": "Xu hướng là bạn đồng hành tốt nhất của tài khoản.",
+      "text": "Thị trường luôn đúng, việc của chúng ta là nương theo dòng tiền.",
+      "quote": "Thị trường luôn đúng, việc của chúng ta là nương theo dòng tiền.",
       "source": "VN Trend",
-      "narration": "Thị trường luôn đúng, và xu hướng chính là bạn đồng hành tốt nhất của tài khoản.",
-      "duration": 5.0
-    },
-    {
-      "type": "bullets",
-      "heading": "Ba bước tham gia bền vững",
-      "items": [
-        "Xác định rõ xu hướng lớn",
-        "Chờ điểm mua chuẩn xác",
-        "Tuân thủ kỷ luật dừng lỗ"
-      ],
-      "narration": "Hãy nhớ ba bước tham gia bền vững gồm xác định rõ xu hướng lớn, chờ điểm mua chuẩn xác và tuân thủ kỷ luật dừng lỗ.",
-      "duration": 6.5
+      "duration": 5.0,
+      "narration": "Thị trường luôn đúng, việc của chúng ta là nương theo dòng tiền lớn."
     },
     {
       "type": "outro",
-      "heading": "Phương pháp trend following, không phải khuyến nghị đầu tư",
+      "heading": "Góc nhìn cá nhân, không phải khuyến nghị đầu tư.",
       "handle": "@VNTrend",
-      "narration": "Đây là góc nhìn cá nhân theo phương pháp trend following, không phải khuyến nghị đầu tư. Hãy theo dõi kênh để cập nhật xu hướng mới.",
-      "duration": 6.5
+      "duration": 5.0,
+      "narration": "Video này là góc nhìn cá nhân theo phương pháp theo sau xu hướng, không phải khuyến nghị đầu tư."
     }
   ],
   "transition": {
