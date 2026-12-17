@@ -21,92 +21,84 @@
     {
       "type": "title",
       "badge": "Góc nhìn VN Trend",
-      "heading": "Sai lầm khi chọn cổ phiếu",
-      "subheading": "Bí mật của nhà đầu tư F một",
+      "heading": "Sai lầm của nhà đầu tư mới",
+      "subheading": "Bí mật sống sót trên thị trường",
       "highlight": [
-        "chọn cổ phiếu"
+        "nhà đầu tư mới"
       ],
-      "narration": "Sai lầm lớn nhất khi mới tham gia thị trường chứng khoán là chọn sai cổ phiếu và cách tiếp cận xu hướng.",
-      "duration": 5.0
+      "duration": 4.5,
+      "narration": "Sai lầm lớn nhất của nhà đầu tư mới khi bước chân vào thị trường chứng khoán là gì?"
     },
     {
       "type": "comparison",
-      "heading": "F không và F một",
+      "heading": "F0 và F1 khác nhau thế nào",
+      "subheading": "Góc nhìn hành vi giao dịch",
       "left": {
         "title": "Nhà đầu tư mới",
         "items": [
-          "Thích mua hàng giá rẻ",
-          "Bắt dao rơi liên tục",
-          "Sợ cổ phiếu tăng nhiều"
+          "Mua vì nghe đồn",
+          "Trung bình giá xuống",
+          "Sợ hãi khi thị trường đỏ"
         ]
       },
       "right": {
-        "title": "Nhà đầu tư kinh nghiệm",
+        "title": "Nhà đầu tư quen",
         "items": [
-          "Mua cổ phiếu mạnh",
-          "Thuận theo dòng tiền",
-          "Chờ xác nhận xu hướng"
+          "Theo dấu dòng tiền",
+          "Tuân thủ điểm cắt lỗ",
+          "Kiên nhẫn chờ xu hướng"
         ]
       },
-      "narration": "Nhà đầu tư mới thường thích mua hàng giá rẻ và bắt dao rơi, trong khi người có kinh nghiệm luôn mua cổ phiếu mạnh và thuận theo dòng tiền lớn.",
-      "duration": 6.5
+      "duration": 6.5,
+      "narration": "Nhà đầu tư mới thường mua vì nghe đồn và trung bình giá xuống, trong khi người có kinh nghiệm luôn theo dấu dòng tiền và tuân thủ điểm cắt lỗ."
+    },
+    {
+      "type": "bar-chart",
+      "heading": "Hiệu suất tài khoản theo phương pháp",
+      "unit": "phần trăm",
+      "data": [
+        {
+          "label": "Đánh theo cảm tính",
+          "value": -15
+        },
+        {
+          "label": "Đua lệnh tin đồn",
+          "value": -5
+        },
+        {
+          "label": "Đi theo xu hướng",
+          "value": 25
+        }
+      ],
+      "duration": 6.5,
+      "narration": "Nhìn vào biểu đồ hiệu suất, đánh theo cảm tính mất mười lăm phần trăm, đua tin đồn âm năm phần trăm, nhưng đi theo xu hướng lại đem lại hai mươi lăm phần trăm lợi nhuận."
     },
     {
       "type": "bullets",
-      "heading": "Ba bước theo dòng tiền",
+      "heading": "Ba quy tắc sống còn",
+      "subheading": "Dành cho người mới bắt đầu",
       "items": [
-        "Quan sát nhóm dẫn dắt",
-        "Chờ nhịp điều chỉnh lành mạnh",
-        "Giải ngân theo đà tăng"
+        "Không chống lại xu hướng chung",
+        "Luôn đặt giới hạn rủi ro",
+        "Quản trị vốn thật chặt chẽ"
       ],
-      "narration": "Hãy ghi nhớ ba bước để đi theo dòng tiền lớn: quan sát nhóm dẫn dắt, chờ nhịp điều chỉnh lành mạnh và giải ngân theo đà tăng.",
-      "duration": 6.0
-    },
-    {
-      "type": "line-chart",
-      "heading": "Biến động giá theo dòng tiền",
-      "unit": "nghìn đồng",
-      "data": [
-        {
-          "label": "Vùng tích lũy",
-          "value": 20
-        },
-        {
-          "label": "Phiên breakout",
-          "value": 35
-        },
-        {
-          "label": "Nhịp xác nhận",
-          "value": 48
-        }
-      ],
-      "narration": "Nhìn vào biểu đồ, giá tăng từ hai mươi lên ba mươi lăm nghìn đồng trong phiên breakout, rồi tiếp tục leo lên bốn mươi tám nghìn đồng ở nhịp xác nhận khi dòng tiền duy trì ổn định.",
-      "duration": 7.0
-    },
-    {
-      "type": "number-counter",
-      "heading": "Xác suất thành công",
-      "value": 70,
-      "number": "bảy mươi",
-      "suffix": "%",
-      "description": "Cơ hội thắng cao hơn khi bạn đi theo xu hướng thay vì chống lại thị trường",
-      "narration": "Xác suất thành công tăng lên bảy mươi phần trăm khi bạn chịu đi theo xu hướng thay vì cố gắng đoán đỉnh hay đáy của thị trường.",
-      "duration": 6.0
+      "duration": 6.0,
+      "narration": "Hãy nhớ ba quy tắc sống còn: không chống lại xu hướng chung, luôn đặt giới hạn rủi ro, và quản trị vốn thật chặt chẽ."
     },
     {
       "type": "quote",
-      "text": "Thị trường không bao giờ sai, chỉ có góc nhìn của chúng ta là cần phải thích nghi.",
-      "quote": "Thị trường không bao giờ sai, chỉ có góc nhìn của chúng ta là cần phải thích nghi.",
+      "text": "Thị trường sinh ra trong hoài nghi, lớn lên trong lo sợ và chết đi trong sự thỏa mãn.",
       "source": "VN Trend",
-      "narration": "Hãy nhớ rằng thị trường không bao giờ sai, chỉ có phương pháp giao dịch của chúng ta là cần phải thích nghi mỗi ngày.",
-      "duration": 5.5
+      "duration": 5.5,
+      "narration": "Như câu nói nổi tiếng, thị trường luôn sinh ra trong hoài nghi và lớn lên trong sự lo sợ của đám đông."
     },
     {
       "type": "outro",
-      "heading": "Theo dõi VN Trend mỗi ngày",
+      "heading": "Đầu tư là hành trình dài",
+      "subheading": "Đây là góc nhìn cá nhân theo phương pháp trend following, không phải khuyến nghị đầu tư.",
       "handle": "@VNTrend",
-      "narration": "Nội dung này là góc nhìn cá nhân theo phương pháp theo đuổi xu hướng, không phải khuyến nghị đầu tư. Nhớ theo dõi kênh VN Trend nhé.",
-      "duration": 6.5
+      "duration": 5.0,
+      "narration": "Đây là góc nhìn cá nhân theo phương pháp trend following, không phải khuyến nghị đầu tư. Hãy theo dõi VN Trend để cập nhật thêm nhiều góc nhìn tài chính."
     }
   ],
   "transition": {
