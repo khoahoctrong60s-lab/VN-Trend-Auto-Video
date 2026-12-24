@@ -21,83 +21,83 @@
     {
       "type": "title",
       "badge": "Góc nhìn VN Trend",
-      "heading": "Sai lầm F0 thường mắc",
-      "subheading": "Bẫy tâm lý khi mới tham gia thị trường",
+      "heading": "Đọc vị dòng tiền thông minh",
+      "subheading": "Bí quyết cho người mới bắt đầu",
       "highlight": [
-        "F0"
+        "dòng tiền thông minh"
       ],
-      "duration": 3.5,
-      "narration": "Sai lầm mà nhiều nhà đầu tư F0 hay mắc phải khi mới bước chân vào thị trường."
-    },
-    {
-      "type": "bullets",
-      "heading": "Ba cạm bẫy tâm lý",
-      "items": [
-        "Mua vì nghe hô hào",
-        "Trung bình giá khi giảm",
-        "Sợ bỏ lỡ cơ hội"
-      ],
-      "duration": 5.2,
-      "narration": "Đó là mua bán chỉ vì nghe hô hào, liên tục trung bình giá khi cổ phiếu rơi và tâm lý sợ bỏ lỡ cơ hội."
-    },
-    {
-      "type": "bar-chart",
-      "heading": "Hiệu suất tài khoản theo chiến lược",
-      "unit": "phần trăm",
-      "data": [
-        {
-          "label": "Đu đỉnh theo tin đồn",
-          "value": -25
-        },
-        {
-          "label": "Đầu tư ngẫu hứng",
-          "value": -10
-        },
-        {
-          "label": "Theo xu hướng chung",
-          "value": 15
-        }
-      ],
-      "duration": 6.5,
-      "narration": "Nhìn vào biểu đồ ta thấy, việc đu đỉnh theo tin đồn khiến tài khoản âm hai lăm phần trăm, trong khi bám theo xu hướng giúp tăng trưởng mười lăm phần trăm."
+      "duration": 4.5,
+      "narration": "Cách đọc vị dòng tiền thông minh trên thị trường chứng khoán dành riêng cho người mới bắt đầu."
     },
     {
       "type": "comparison",
-      "heading": "F0 và người có kinh nghiệm",
+      "heading": "Nhà đầu tư mới và chuyên nghiệp",
+      "subheading": "Nhìn nhận thị trường khác nhau thế nào",
       "left": {
-        "title": "F0 cảm tính",
+        "title": "Người mới",
         "items": [
-          "Chơi tất tay",
-          "Xem bảng điện cả ngày",
-          "Cắt lỗ là thất bại"
+          "Mua theo tin đồn",
+          "Thích bắt đáy cổ phiếu",
+          "Sợ khi thị trường giảm"
         ]
       },
       "right": {
-        "title": "Nhà đầu tư bền vững",
+        "title": "Dòng lớn",
         "items": [
-          "Quản trị vốn chặt",
-          "Tuân thủ kỷ luật",
-          "Xem cắt lỗ là bảo hiểm"
+          "Theo xu hướng lớn",
+          "Mua khi giá breakout",
+          "Chờ xác nhận dòng tiền"
         ]
       },
-      "duration": 6.8,
-      "narration": "F0 thường chơi tất tay và xem bảng điện cả ngày, còn nhà đầu tư bền vững luôn quản trị vốn và tuân thủ kỷ luật."
+      "duration": 7.0,
+      "narration": "Người mới thường mua theo tin đồn và thích bắt đáy, trong khi dòng tiền lớn luôn chờ tín hiệu breakout và mua theo xu hướng."
+    },
+    {
+      "type": "bullets",
+      "heading": "Ba bước nhận diện xu hướng",
+      "subheading": "Phương pháp trend following cơ bản",
+      "items": [
+        "Xác định xu hướng lớn của VN-Index",
+        "Tìm các nhóm ngành đang dẫn dắt",
+        "Kiên nhẫn chờ điểm mua chuẩn kỹ thuật"
+      ],
+      "duration": 7.0,
+      "narration": "Ba bước để nhận diện xu hướng gồm xác định xu hướng lớn của VN Index, tìm nhóm ngành dẫn dắt và chờ điểm mua chuẩn kỹ thuật."
+    },
+    {
+      "type": "bar-chart",
+      "heading": "Khối lượng giao dịch qua các phiên",
+      "unit": "triệu CP",
+      "data": [
+        {
+          "label": "Phiên tích lũy",
+          "value": 12
+        },
+        {
+          "label": "Phiên breakout",
+          "value": 45
+        },
+        {
+          "label": "Phiên xác nhận",
+          "value": 28
+        }
+      ],
+      "duration": 7.5,
+      "narration": "Khối lượng vọt từ mười hai lên bốn mươi lăm triệu cổ phiếu đúng phiên breakout, sau đó duy trì hai mươi tám triệu ở phiên xác nhận để chứng tỏ dòng tiền lớn đã nhập cuộc."
     },
     {
       "type": "quote",
-      "heading": "Bài học xương máu",
-      "text": "Thị trường luôn đúng, chỉ có góc nhìn của chúng ta cần phải linh hoạt thay đổi.",
+      "text": "Xu hướng là bạn của bạn cho đến khi nó đảo chiều.",
       "source": "VN Trend",
-      "duration": 4.8,
-      "narration": "Thị trường luôn đúng, chỉ có góc nhìn của chúng ta là cần phải linh hoạt thay đổi theo thời gian."
+      "duration": 4.5,
+      "narration": "Hãy nhớ câu nói kinh điển: xu hướng là bạn của bạn cho đến khi nó đảo chiều."
     },
     {
       "type": "outro",
-      "heading": "Góc nhìn tham khảo",
-      "subheading": "Phương pháp theo xu hướng",
+      "heading": "Theo dõi VN Trend mỗi ngày",
       "handle": "@VNTrend",
-      "duration": 4.5,
-      "narration": "Đây là góc nhìn cá nhân theo phương pháp theo xu hướng, không phải là khuyến nghị đầu tư."
+      "duration": 5.0,
+      "narration": "Đây là góc nhìn cá nhân theo phương pháp trend following, không phải khuyến nghị đầu tư. Đừng quên theo dõi VN Trend để cập nhật thông tin hữu ích."
     }
   ],
   "transition": {
