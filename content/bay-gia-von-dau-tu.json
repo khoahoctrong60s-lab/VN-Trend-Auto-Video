@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "bay-gia-von-dau-tu",
+    "format": "vertical",
+    "fps": 30,
+    "theme": "vn-trend",
+    "language": "vi"
+  },
+  "audio": {
+    "musicVolume": 0.22,
+    "musicFadeOut": 2.5,
+    "manifest": "/assets/audio/manifest.json",
+    "narration": {
+      "provider": "edge",
+      "voice": "vi-VN-HoaiMyNeural",
+      "rate": "+12%",
+      "delay": 0.3
+    }
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "badge": "Góc nhìn VN Trend",
+      "heading": "Bẫy giá vốn trung bình",
+      "subheading": "Sai lầm phổ biến của nhà đầu tư mới",
+      "highlight": [
+        "Bẫy giá vốn"
+      ],
+      "duration": 4.5,
+      "narration": "Nhiều nhà đầu tư hay mắc kẹt với bẫy giá vốn trung bình khi cổ phiếu giảm sâu."
+    },
+    {
+      "type": "bullets",
+      "heading": "Dấu hiệu nhận biết",
+      "items": [
+        "Liên tục mua thêm khi lỗ",
+        "Tài khoản ngày càng nặng",
+        "Hết sạch tiền mặt dự trữ"
+      ],
+      "duration": 6.5,
+      "narration": "Bạn liên tục mua thêm khi lỗ, khiến tài khoản ngày càng nặng gánh và nhanh chóng hết sạch tiền mặt dự trữ."
+    },
+    {
+      "type": "bar-chart",
+      "heading": "Tỷ trọng vốn theo nhịp giảm",
+      "unit": "phần trăm",
+      "data": [
+        {
+          "label": "Nhịp giảm đầu",
+          "value": 20
+        },
+        {
+          "label": "Nhịp giảm sâu",
+          "value": 50
+        },
+        {
+          "label": "Đáy hoảng loạn",
+          "value": 90
+        }
+      ],
+      "duration": 7.5,
+      "narration": "Tỷ trọng vốn bị kéo từ hai mươi phần trăm lên tới chín mươi phần trăm ở vùng đáy hoảng loạn, rủi ro phình to."
+    },
+    {
+      "type": "comparison",
+      "heading": "Trung bình giá vs Cắt lỗ",
+      "left": {
+        "title": "Bình quân giá",
+        "items": [
+          "Càng mua càng lỗ",
+          "Giam vốn dài hạn",
+          "Tâm lý hoảng loạn"
+        ]
+      },
+      "right": {
+        "title": "Quản trị rủi ro",
+        "items": [
+          "Bảo vệ tiền mặt",
+          "Chủ động xu hướng",
+          "Sẵn sàng cơ hội mới"
+        ]
+      },
+      "duration": 7.5,
+      "narration": "Bình quân giá khiến bạn càng mua càng lỗ và giam vốn dài hạn. Ngược lại, quản trị rủi ro giúp bảo vệ tiền mặt và sẵn sàng cơ hội mới."
+    },
+    {
+      "type": "quote",
+      "text": "Đừng ném tiền tốt đuổi theo tiền xấu trong một xu hướng giảm.",
+      "source": "VN Trend",
+      "duration": 5.0,
+      "narration": "Hãy nhớ đừng bao giờ ném tiền tốt đuổi theo tiền xấu trong một xu hướng giảm rõ rệt."
+    },
+    {
+      "type": "outro",
+      "heading": "Giao dịch theo xu hướng",
+      "subheading": "Đây là góc nhìn cá nhân theo phương pháp trend following, không phải khuyến nghị đầu tư.",
+      "handle": "@VNTrend",
+      "duration": 5.5,
+      "narration": "Đây là góc nhìn cá nhân theo phương pháp trend following, không phải khuyến nghị đầu tư. Theo dõi VN Trend để cập nhật thêm kiến thức mỗi ngày."
+    }
+  ],
+  "transition": {
+    "type": "slide-up",
+    "duration": 0.4
+  }
+}
